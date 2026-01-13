@@ -1,0 +1,124 @@
+{
+  "placeholderImages": [
+    {
+      "id": "prod-1",
+      "description": "Durable hiking boots",
+      "imageUrl": "https://images.unsplash.com/photo-1617179395455-101d786b4b7d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoaWtpbmclMjBib290c3xlbnwwfHx8fDE3NjYwNzkxNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hiking boots"
+    },
+    {
+      "id": "prod-2",
+      "description": "All-weather backpack",
+      "imageUrl": "https://images.unsplash.com/photo-1617818748592-2610ed08c946?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiYWNrcGFjayUyMG5hdHVyZXxlbnwwfHx8fDE3NjYxNTQ3NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "backpack nature"
+    },
+    {
+      "id": "prod-3",
+      "description": "Ultralight camping tent",
+      "imageUrl": "https://images.unsplash.com/photo-1713981172271-3ac9d041ea1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0ZW50JTIwY2FtcGluZ3xlbnwwfHx8fDE3NjYxNTQ3NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tent camping"
+    },
+    {
+      "id": "prod-4",
+      "description": "Insulated water bottle",
+      "imageUrl": "https://images.unsplash.com/photo-1605608800690-9e496dfdac1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3YXRlciUyMGJvdHRsZXxlbnwwfHx8fDE3NjYwNDk2MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "water bottle"
+    },
+    {
+      "id": "prod-5",
+      "description": "Sleek minimalist desk lamp",
+      "imageUrl": "https://images.unsplash.com/photo-1619608135352-868e8313e121?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkZXNrJTIwbGFtcHxlbnwwfHx8fDE3NjYxNTIzNzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desk lamp"
+    },
+    {
+      "id": "prod-6",
+      "description": "Ergonomic laptop stand",
+      "imageUrl": "https://images.unsplash.com/photo-1623251606108-512c7c4a3507?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsYXB0b3AlMjBzdGFuZHxlbnwwfHx8fDE3NjYxNTQ3NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "laptop stand"
+    },
+    {
+      "id": "prod-7",
+      "description": "Leather-bound notebook",
+      "imageUrl": "https://images.unsplash.com/photo-1611473444578-f0c395db4a65?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxub3RlYm9vayUyMGpvdXJuYWx8ZW58MHx8fHwxNzY2MTU0NzQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "notebook journal"
+    },
+    {
+      "id": "prod-8",
+      "description": "Matte black fountain pen",
+      "imageUrl": "https://images.unsplash.com/photo-1473186505569-9c61870c11f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmb3VudGFpbiUyMHBlbnxlbnwwfHx8fDE3NjYwNjIzNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fountain pen"
+    },
+    {
+      "id": "prod-9",
+      "description": "Designer leather jacket",
+      "imageUrl": "https://images.unsplash.com/photo-1489286696299-aa7486820bd5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsZWF0aGVyJTIwamFja2V0fGVufDB8fHx8MTc2NjA3NzkyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather jacket"
+    },
+    {
+      "id": "prod-10",
+      "description": "Craft cocktail set",
+      "imageUrl": "https://images.unsplash.com/photo-1637970214873-e07e3c38c40e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb2NrdGFpbCUyMHNldHxlbnwwfHx8fDE3NjYxNTQ3NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cocktail set"
+    },
+    {
+      "id": "prod-11",
+      "description": "Wireless neon headphones",
+      "imageUrl": "https://images.unsplash.com/photo-1741745978060-9add161ba2c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoZWFkcGhvbmVzJTIwbmVvbnxlbnwwfHx8fDE3NjYxNTQ3NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "headphones neon"
+    },
+    {
+      "id": "prod-12",
+      "description": "Stylish Chelsea boots",
+      "imageUrl": "https://images.unsplash.com/photo-1630837792758-604e4bd13e2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjaGVsc2VhJTIwYm9vdHN8ZW58MHx8fHwxNzY2MTU0NzQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chelsea boots"
+    },
+    {
+      "id": "prod-13",
+      "description": "Plush cashmere throw blanket",
+      "imageUrl": "https://images.unsplash.com/photo-1672975506913-156aa3fee594?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0aHJvdyUyMGJsYW5rZXR8ZW58MHx8fHwxNzY2MTM3ODMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "throw blanket"
+    },
+    {
+      "id": "prod-14",
+      "description": "Aromatherapy diffuser",
+      "imageUrl": "https://images.unsplash.com/photo-1625479968533-de325eb299a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhcm9tYSUyMGRpZmZ1c2VyfGVufDB8fHx8MTc2NjE1NDc0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "aroma diffuser"
+    },
+    {
+      "id": "prod-15",
+      "description": "Gourmet coffee press",
+      "imageUrl": "https://images.unsplash.com/photo-1666603012208-340170e94be0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb2ZmZWUlMjBwcmVzc3xlbnwwfHx8fDE3NjYxNTQ3NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee press"
+    },
+    {
+      "id": "prod-16",
+      "description": "Set of cozy lounge pants",
+      "imageUrl": "https://images.unsplash.com/photo-1765828590001-ac9b496b4f70?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsb3VuZ2UlMjBwYW50c3xlbnwwfHx8fDE3NjYxNTQ3NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lounge pants"
+    },
+    {
+      "id": "prod-17",
+      "description": "High-performance running shoes",
+      "imageUrl": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxydW5uaW5nJTIwc2hvZXN8ZW58MHx8fHwxNzY2MDc5MTYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "running shoes"
+    },
+    {
+      "id": "prod-18",
+      "description": "Smart fitness tracker",
+      "imageUrl": "https://images.unsplash.com/photo-1561212942-0d77ee345b35?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmaXRuZXNzJTIwdHJhY2tlcnxlbnwwfHx8fDE3NjYwNzA5NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fitness tracker"
+    },
+    {
+      "id": "prod-19",
+      "description": "Adjustable dumbbell set",
+      "imageUrl": "https://picsum.photos/seed/19/600/800",
+      "imageHint": "dumbbell set"
+    },
+    {
+      "id": "prod-20",
+      "description": "Yoga mat and block set",
+      "imageUrl": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx5b2dhJTIwbWF0fGVufDB8fHx8MTc2NjExNjM2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "yoga mat"
+    }
+  ]
+}
